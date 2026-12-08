@@ -1,0 +1,3930 @@
+{
+  "overall": {
+    "companies_by_offers": [
+      {
+        "company": "Emmvee Energy",
+        "total_offers": 119
+      },
+      {
+        "company": "Teachnook",
+        "total_offers": 95
+      },
+      {
+        "company": "IOPEX Technologies",
+        "total_offers": 68
+      },
+      {
+        "company": "Launched Global",
+        "total_offers": 67
+      },
+      {
+        "company": "Intraniz / Internspot",
+        "total_offers": 50
+      },
+      {
+        "company": "Pentagon Space",
+        "total_offers": 47
+      },
+      {
+        "company": "EduStation",
+        "total_offers": 43
+      },
+      {
+        "company": "Nexus India Pvt Ltd",
+        "total_offers": 36
+      },
+      {
+        "company": "WizzyBox",
+        "total_offers": 35
+      },
+      {
+        "company": "Intrainz Innovation",
+        "total_offers": 27
+      },
+      {
+        "company": "TCS Ninja",
+        "total_offers": 26
+      },
+      {
+        "company": "Tata Electronics",
+        "total_offers": 24
+      },
+      {
+        "company": "rProcess",
+        "total_offers": 24
+      },
+      {
+        "company": "6D Technologies",
+        "total_offers": 24
+      },
+      {
+        "company": "Awign",
+        "total_offers": 23
+      },
+      {
+        "company": "Skillumni",
+        "total_offers": 22
+      },
+      {
+        "company": "Dhee Coding",
+        "total_offers": 20
+      },
+      {
+        "company": "IBM",
+        "total_offers": 20
+      },
+      {
+        "company": "Tech Mahindra",
+        "total_offers": 19
+      },
+      {
+        "company": "Sr'S Adyapan Edutech Private Limited",
+        "total_offers": 19
+      },
+      {
+        "company": "Infosys",
+        "total_offers": 19
+      },
+      {
+        "company": "Ethnus",
+        "total_offers": 18
+      },
+      {
+        "company": "Tecnotree",
+        "total_offers": 17
+      },
+      {
+        "company": "QSpiders",
+        "total_offers": 17
+      },
+      {
+        "company": "EqualizeRCM",
+        "total_offers": 17
+      },
+      {
+        "company": "First floor",
+        "total_offers": 17
+      },
+      {
+        "company": "Launched",
+        "total_offers": 16
+      },
+      {
+        "company": "Technook",
+        "total_offers": 16
+      },
+      {
+        "company": "Itc Infotech",
+        "total_offers": 15
+      },
+      {
+        "company": "K12 Technologies",
+        "total_offers": 15
+      },
+      {
+        "company": "Foxconn",
+        "total_offers": 15
+      },
+      {
+        "company": "MGH Infrastructure",
+        "total_offers": 14
+      },
+      {
+        "company": "TCS Digital",
+        "total_offers": 14
+      },
+      {
+        "company": "Codeyoung",
+        "total_offers": 12
+      },
+      {
+        "company": "Global Quest Technologies",
+        "total_offers": 12
+      },
+      {
+        "company": "SMG Ventures",
+        "total_offers": 11
+      },
+      {
+        "company": "Kaynes Technology",
+        "total_offers": 11
+      },
+      {
+        "company": "Advanced Transmission",
+        "total_offers": 11
+      },
+      {
+        "company": "Leepra Technologies Pvt Ltd",
+        "total_offers": 11
+      },
+      {
+        "company": "Coforge BPS",
+        "total_offers": 10
+      },
+      {
+        "company": "Skyra",
+        "total_offers": 10
+      },
+      {
+        "company": "Skyra Techscape Pvt., Ltd.",
+        "total_offers": 10
+      },
+      {
+        "company": "Prabodhitha",
+        "total_offers": 10
+      },
+      {
+        "company": "Isocrates",
+        "total_offers": 10
+      },
+      {
+        "company": "NBS Bio Scientific Pvt. Ltd",
+        "total_offers": 9
+      },
+      {
+        "company": "Pricol Precision Products Pvt. Ltd",
+        "total_offers": 9
+      },
+      {
+        "company": "Aarbee Structures",
+        "total_offers": 9
+      },
+      {
+        "company": "Rinex Technologies",
+        "total_offers": 8
+      },
+      {
+        "company": "Dyashin Technosoft",
+        "total_offers": 8
+      },
+      {
+        "company": "Machani Ramesh Engineering Pvt. Ltd.",
+        "total_offers": 8
+      },
+      {
+        "company": "Tycoon Innovative Technology",
+        "total_offers": 7
+      },
+      {
+        "company": "Theorem",
+        "total_offers": 7
+      },
+      {
+        "company": "Yoho Interiors",
+        "total_offers": 7
+      },
+      {
+        "company": "Shathayu Constructions",
+        "total_offers": 6
+      },
+      {
+        "company": "Sobha Limited",
+        "total_offers": 6
+      },
+      {
+        "company": "Kuduma Precisions",
+        "total_offers": 6
+      },
+      {
+        "company": "Nexus India INC",
+        "total_offers": 6
+      },
+      {
+        "company": "Strategent Tech",
+        "total_offers": 6
+      },
+      {
+        "company": "TalentPace",
+        "total_offers": 6
+      },
+      {
+        "company": "Skillumini",
+        "total_offers": 5
+      },
+      {
+        "company": "HeartiestMind Technologies",
+        "total_offers": 5
+      },
+      {
+        "company": "BK Power Tech",
+        "total_offers": 5
+      },
+      {
+        "company": "Mphasis",
+        "total_offers": 5
+      },
+      {
+        "company": "Juego Studios",
+        "total_offers": 5
+      },
+      {
+        "company": "Zenith Constructions",
+        "total_offers": 5
+      },
+      {
+        "company": "Coforge",
+        "total_offers": 5
+      },
+      {
+        "company": "Accord Software",
+        "total_offers": 5
+      },
+      {
+        "company": "Alpha Innovations",
+        "total_offers": 5
+      },
+      {
+        "company": "Vstand4U",
+        "total_offers": 4
+      },
+      {
+        "company": "ThinkSonic Global Solution Pvrt Ltd",
+        "total_offers": 4
+      },
+      {
+        "company": "Advance Estimating",
+        "total_offers": 4
+      },
+      {
+        "company": "E and Y",
+        "total_offers": 4
+      },
+      {
+        "company": "ATEU Software",
+        "total_offers": 4
+      },
+      {
+        "company": "Suraksha Constructions",
+        "total_offers": 4
+      },
+      {
+        "company": "S R Constructions",
+        "total_offers": 4
+      },
+      {
+        "company": "Khyath Tech Media Pvt Ltd",
+        "total_offers": 4
+      },
+      {
+        "company": "Innoknowvex Pvt Ltd",
+        "total_offers": 4
+      },
+      {
+        "company": "Trelleborg India Pvt. Ltd",
+        "total_offers": 4
+      },
+      {
+        "company": "Three Plus Architects And Engineers",
+        "total_offers": 4
+      },
+      {
+        "company": "Ust Global",
+        "total_offers": 4
+      },
+      {
+        "company": "SASMOS HET Technologies",
+        "total_offers": 4
+      },
+      {
+        "company": "Evobi Automations",
+        "total_offers": 3
+      },
+      {
+        "company": "Elobchip Electronics",
+        "total_offers": 3
+      },
+      {
+        "company": "First Floor Digital agency",
+        "total_offers": 3
+      },
+      {
+        "company": "SAVHN Tech Solutions",
+        "total_offers": 3
+      },
+      {
+        "company": "esenz innovations pvt. ltd.",
+        "total_offers": 3
+      },
+      {
+        "company": "Sniper Systems & Solutions Pvt Ltd.",
+        "total_offers": 3
+      },
+      {
+        "company": "7 Edge",
+        "total_offers": 3
+      },
+      {
+        "company": "Akamai Technologies",
+        "total_offers": 3
+      },
+      {
+        "company": "Desapex",
+        "total_offers": 3
+      },
+      {
+        "company": "Cyber Intelligence Global LLP",
+        "total_offers": 3
+      },
+      {
+        "company": "DigiBull AI Private Limited",
+        "total_offers": 3
+      },
+      {
+        "company": "Sonata Software",
+        "total_offers": 3
+      },
+      {
+        "company": "Maharaja Institute of Technology Mysore",
+        "total_offers": 3
+      },
+      {
+        "company": "Happiest Minds",
+        "total_offers": 3
+      },
+      {
+        "company": "Berger Paints",
+        "total_offers": 3
+      },
+      {
+        "company": "Builtech Engineering Solutions",
+        "total_offers": 3
+      },
+      {
+        "company": "IFFCO Dubai",
+        "total_offers": 3
+      },
+      {
+        "company": "Godigit",
+        "total_offers": 3
+      },
+      {
+        "company": "Globussoft",
+        "total_offers": 3
+      },
+      {
+        "company": "At & S",
+        "total_offers": 3
+      },
+      {
+        "company": "Fourth Wall Studio",
+        "total_offers": 3
+      },
+      {
+        "company": "Emplay",
+        "total_offers": 3
+      },
+      {
+        "company": "Indo-Mim",
+        "total_offers": 3
+      },
+      {
+        "company": "Jaro Education",
+        "total_offers": 3
+      },
+      {
+        "company": "Smartsoc",
+        "total_offers": 3
+      },
+      {
+        "company": "Shahi Exports",
+        "total_offers": 3
+      },
+      {
+        "company": "Vidyanth Edutech Pvt Ltd",
+        "total_offers": 3
+      },
+      {
+        "company": "KGK Engineering",
+        "total_offers": 3
+      },
+      {
+        "company": "Sacha Engineering",
+        "total_offers": 2
+      },
+      {
+        "company": "Sanrad Medical Systems Pvt Ltd",
+        "total_offers": 2
+      },
+      {
+        "company": "Immaculate Education Service",
+        "total_offers": 2
+      },
+      {
+        "company": "KodNest Technologies Pvt Ltd",
+        "total_offers": 2
+      },
+      {
+        "company": "Lumen Tech",
+        "total_offers": 2
+      },
+      {
+        "company": "Zero 2 Infinity",
+        "total_offers": 2
+      },
+      {
+        "company": "Xtransmatrix",
+        "total_offers": 2
+      },
+      {
+        "company": "Abhivriddhi Constructions",
+        "total_offers": 2
+      },
+      {
+        "company": "Abhivriddhi Infratech",
+        "total_offers": 2
+      },
+      {
+        "company": "Amarakosha Tech",
+        "total_offers": 2
+      },
+      {
+        "company": "EV91 Technologies Pvt. Ltd.",
+        "total_offers": 2
+      },
+      {
+        "company": "Conceptia Software Tecchnologies Pvt Ltd",
+        "total_offers": 2
+      },
+      {
+        "company": "ATME College of Engineering",
+        "total_offers": 2
+      },
+      {
+        "company": "Accenture",
+        "total_offers": 2
+      },
+      {
+        "company": "AUNDE Boshoku Pvt. Ltd.",
+        "total_offers": 2
+      },
+      {
+        "company": "Hexaware",
+        "total_offers": 2
+      },
+      {
+        "company": "CGS",
+        "total_offers": 2
+      },
+      {
+        "company": "Specbee",
+        "total_offers": 2
+      },
+      {
+        "company": "Vidhyanth",
+        "total_offers": 2
+      },
+      {
+        "company": "Vlookup Business Solutions Pvt. Ltd.",
+        "total_offers": 2
+      },
+      {
+        "company": "Technodyne Informatics",
+        "total_offers": 2
+      },
+      {
+        "company": "Prakruthi Constructions",
+        "total_offers": 2
+      },
+      {
+        "company": "Rangsons Aerospace Private Limited",
+        "total_offers": 2
+      },
+      {
+        "company": "Nascent Constructions",
+        "total_offers": 2
+      },
+      {
+        "company": "NNF Tech Pvt ltd",
+        "total_offers": 2
+      },
+      {
+        "company": "Muthoot Finance Corp",
+        "total_offers": 2
+      },
+      {
+        "company": "Object IT Solutions",
+        "total_offers": 2
+      },
+      {
+        "company": "QC Consulting Pvt Ltd.",
+        "total_offers": 2
+      },
+      {
+        "company": "Quest Global",
+        "total_offers": 2
+      },
+      {
+        "company": "RP Automation",
+        "total_offers": 2
+      },
+      {
+        "company": "Padmini Aromatics",
+        "total_offers": 2
+      },
+      {
+        "company": "Hombale Constructions",
+        "total_offers": 2
+      },
+      {
+        "company": "Armsoftech Air",
+        "total_offers": 1
+      },
+      {
+        "company": "Altimetrik",
+        "total_offers": 1
+      },
+      {
+        "company": "Dms, Rie",
+        "total_offers": 1
+      },
+      {
+        "company": "Alchemy Techsol India Pvt. Ltd.",
+        "total_offers": 1
+      },
+      {
+        "company": "Airowire Network Pvt Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "Anasol Consultancy Services",
+        "total_offers": 1
+      },
+      {
+        "company": "Aahana Systems and Solutions",
+        "total_offers": 1
+      },
+      {
+        "company": "IQVIA",
+        "total_offers": 1
+      },
+      {
+        "company": "ICRC",
+        "total_offers": 1
+      },
+      {
+        "company": "Hutech Solutions",
+        "total_offers": 1
+      },
+      {
+        "company": "Hyhaus",
+        "total_offers": 1
+      },
+      {
+        "company": "G7 CR Technologies India Pvt. Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "HermanMiller",
+        "total_offers": 1
+      },
+      {
+        "company": "First American",
+        "total_offers": 1
+      },
+      {
+        "company": "ExcelSoft Technologies Pvt Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "E Civil Consulting Engineers",
+        "total_offers": 1
+      },
+      {
+        "company": "Crayon",
+        "total_offers": 1
+      },
+      {
+        "company": "Cleanfix Schevaran Systems PVT LTD",
+        "total_offers": 1
+      },
+      {
+        "company": "Christ College Srirampura, Mysuru",
+        "total_offers": 1
+      },
+      {
+        "company": "Credenza Building Solutions",
+        "total_offers": 1
+      },
+      {
+        "company": "Destination Codegnan",
+        "total_offers": 1
+      },
+      {
+        "company": "Difacto Robotics Automation",
+        "total_offers": 1
+      },
+      {
+        "company": "Askar Microns",
+        "total_offers": 1
+      },
+      {
+        "company": "Capulus Technologies Private Limited",
+        "total_offers": 1
+      },
+      {
+        "company": "Capgemini",
+        "total_offers": 1
+      },
+      {
+        "company": "Bytamorph Zona Pvt Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "BRR Mahajana First Grade College, Mysuru",
+        "total_offers": 1
+      },
+      {
+        "company": "Bajaj Allianz",
+        "total_offers": 1
+      },
+      {
+        "company": "Armsoftech company",
+        "total_offers": 1
+      },
+      {
+        "company": "Automotive Excel",
+        "total_offers": 1
+      },
+      {
+        "company": "BOSCH Limited Adugodi",
+        "total_offers": 1
+      },
+      {
+        "company": "JSS Science and Technology University",
+        "total_offers": 1
+      },
+      {
+        "company": "Isecurion Technology and Consulting Pvt Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "IQVIA Rds India pvt Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "Intern at sukta solutions pvt Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "Icube Consulting Services",
+        "total_offers": 1
+      },
+      {
+        "company": "Kyndryl",
+        "total_offers": 1
+      },
+      {
+        "company": "L&T",
+        "total_offers": 1
+      },
+      {
+        "company": "Maple Labs",
+        "total_offers": 1
+      },
+      {
+        "company": "Robosoft Technologies Private Limited",
+        "total_offers": 1
+      },
+      {
+        "company": "Rk Infrastructures",
+        "total_offers": 1
+      },
+      {
+        "company": "Rishifibc",
+        "total_offers": 1
+      },
+      {
+        "company": "Resourcepro",
+        "total_offers": 1
+      },
+      {
+        "company": "Relyonsoft Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "Planiya Designs And Constructions",
+        "total_offers": 1
+      },
+      {
+        "company": "Priacc Innovations",
+        "total_offers": 1
+      },
+      {
+        "company": "Outworx",
+        "total_offers": 1
+      },
+      {
+        "company": "Nexus Digitech Solutions",
+        "total_offers": 1
+      },
+      {
+        "company": "Narayana Health Care",
+        "total_offers": 1
+      },
+      {
+        "company": "Nakshatra Namaha Creations",
+        "total_offers": 1
+      },
+      {
+        "company": "NDRK first grade college",
+        "total_offers": 1
+      },
+      {
+        "company": "PEOL Technologies",
+        "total_offers": 1
+      },
+      {
+        "company": "Omni Matrix Pvt ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "Sanria Engineering and Consulting",
+        "total_offers": 1
+      },
+      {
+        "company": "STEM Avishkar",
+        "total_offers": 1
+      },
+      {
+        "company": "Tayana Mobility Technologies Pvt. Ltd.",
+        "total_offers": 1
+      },
+      {
+        "company": "TCS - Prime",
+        "total_offers": 1
+      },
+      {
+        "company": "TCS",
+        "total_offers": 1
+      },
+      {
+        "company": "Sree Cauvery First Grade College",
+        "total_offers": 1
+      },
+      {
+        "company": "Spinny",
+        "total_offers": 1
+      },
+      {
+        "company": "Software Engineer at Securaa.io",
+        "total_offers": 1
+      },
+      {
+        "company": "Technical Trainee",
+        "total_offers": 1
+      },
+      {
+        "company": "Team Lease",
+        "total_offers": 1
+      },
+      {
+        "company": "Universal Surveyors And Soil Testing Lab",
+        "total_offers": 1
+      },
+      {
+        "company": "Unicorn Medix",
+        "total_offers": 1
+      },
+      {
+        "company": "Thought works",
+        "total_offers": 1
+      },
+      {
+        "company": "V2Soft Pvt. Ltd",
+        "total_offers": 1
+      },
+      {
+        "company": "Welspun",
+        "total_offers": 1
+      },
+      {
+        "company": "Virtuele",
+        "total_offers": 1
+      },
+      {
+        "company": "Yeshas Academy",
+        "total_offers": 1
+      },
+      {
+        "company": "Zscaler",
+        "total_offers": 1
+      }
+    ],
+    "companies_by_unique_placed": [
+      {
+        "company": "Emmvee Energy",
+        "unique_placed_students": 119
+      },
+      {
+        "company": "Teachnook",
+        "unique_placed_students": 95
+      },
+      {
+        "company": "IOPEX Technologies",
+        "unique_placed_students": 68
+      },
+      {
+        "company": "Launched Global",
+        "unique_placed_students": 67
+      },
+      {
+        "company": "Intraniz / Internspot",
+        "unique_placed_students": 50
+      },
+      {
+        "company": "Pentagon Space",
+        "unique_placed_students": 47
+      },
+      {
+        "company": "EduStation",
+        "unique_placed_students": 43
+      },
+      {
+        "company": "Nexus India Pvt Ltd",
+        "unique_placed_students": 36
+      },
+      {
+        "company": "WizzyBox",
+        "unique_placed_students": 35
+      },
+      {
+        "company": "Intrainz Innovation",
+        "unique_placed_students": 27
+      },
+      {
+        "company": "TCS Ninja",
+        "unique_placed_students": 26
+      },
+      {
+        "company": "Tata Electronics",
+        "unique_placed_students": 24
+      },
+      {
+        "company": "rProcess",
+        "unique_placed_students": 24
+      },
+      {
+        "company": "6D Technologies",
+        "unique_placed_students": 24
+      },
+      {
+        "company": "Awign",
+        "unique_placed_students": 23
+      },
+      {
+        "company": "Skillumni",
+        "unique_placed_students": 22
+      },
+      {
+        "company": "Dhee Coding",
+        "unique_placed_students": 20
+      },
+      {
+        "company": "IBM",
+        "unique_placed_students": 20
+      },
+      {
+        "company": "Tech Mahindra",
+        "unique_placed_students": 19
+      },
+      {
+        "company": "Sr'S Adyapan Edutech Private Limited",
+        "unique_placed_students": 19
+      },
+      {
+        "company": "Infosys",
+        "unique_placed_students": 19
+      },
+      {
+        "company": "Ethnus",
+        "unique_placed_students": 18
+      },
+      {
+        "company": "Tecnotree",
+        "unique_placed_students": 17
+      },
+      {
+        "company": "QSpiders",
+        "unique_placed_students": 17
+      },
+      {
+        "company": "EqualizeRCM",
+        "unique_placed_students": 17
+      },
+      {
+        "company": "First floor",
+        "unique_placed_students": 17
+      },
+      {
+        "company": "Launched",
+        "unique_placed_students": 16
+      },
+      {
+        "company": "Technook",
+        "unique_placed_students": 16
+      },
+      {
+        "company": "Itc Infotech",
+        "unique_placed_students": 15
+      },
+      {
+        "company": "K12 Technologies",
+        "unique_placed_students": 15
+      },
+      {
+        "company": "Foxconn",
+        "unique_placed_students": 15
+      },
+      {
+        "company": "MGH Infrastructure",
+        "unique_placed_students": 14
+      },
+      {
+        "company": "TCS Digital",
+        "unique_placed_students": 14
+      },
+      {
+        "company": "Codeyoung",
+        "unique_placed_students": 12
+      },
+      {
+        "company": "Global Quest Technologies",
+        "unique_placed_students": 12
+      },
+      {
+        "company": "SMG Ventures",
+        "unique_placed_students": 11
+      },
+      {
+        "company": "Kaynes Technology",
+        "unique_placed_students": 11
+      },
+      {
+        "company": "Advanced Transmission",
+        "unique_placed_students": 11
+      },
+      {
+        "company": "Leepra Technologies Pvt Ltd",
+        "unique_placed_students": 11
+      },
+      {
+        "company": "Coforge BPS",
+        "unique_placed_students": 10
+      },
+      {
+        "company": "Skyra",
+        "unique_placed_students": 10
+      },
+      {
+        "company": "Skyra Techscape Pvt., Ltd.",
+        "unique_placed_students": 10
+      },
+      {
+        "company": "Prabodhitha",
+        "unique_placed_students": 10
+      },
+      {
+        "company": "Isocrates",
+        "unique_placed_students": 10
+      },
+      {
+        "company": "NBS Bio Scientific Pvt. Ltd",
+        "unique_placed_students": 9
+      },
+      {
+        "company": "Pricol Precision Products Pvt. Ltd",
+        "unique_placed_students": 9
+      },
+      {
+        "company": "Aarbee Structures",
+        "unique_placed_students": 9
+      },
+      {
+        "company": "Rinex Technologies",
+        "unique_placed_students": 8
+      },
+      {
+        "company": "Dyashin Technosoft",
+        "unique_placed_students": 8
+      },
+      {
+        "company": "Machani Ramesh Engineering Pvt. Ltd.",
+        "unique_placed_students": 8
+      },
+      {
+        "company": "Tycoon Innovative Technology",
+        "unique_placed_students": 7
+      },
+      {
+        "company": "Theorem",
+        "unique_placed_students": 7
+      },
+      {
+        "company": "Yoho Interiors",
+        "unique_placed_students": 7
+      },
+      {
+        "company": "Shathayu Constructions",
+        "unique_placed_students": 6
+      },
+      {
+        "company": "Sobha Limited",
+        "unique_placed_students": 6
+      },
+      {
+        "company": "Kuduma Precisions",
+        "unique_placed_students": 6
+      },
+      {
+        "company": "Nexus India INC",
+        "unique_placed_students": 6
+      },
+      {
+        "company": "Strategent Tech",
+        "unique_placed_students": 6
+      },
+      {
+        "company": "TalentPace",
+        "unique_placed_students": 6
+      },
+      {
+        "company": "Skillumini",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "HeartiestMind Technologies",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "BK Power Tech",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "Mphasis",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "Juego Studios",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "Zenith Constructions",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "Coforge",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "Accord Software",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "Alpha Innovations",
+        "unique_placed_students": 5
+      },
+      {
+        "company": "Vstand4U",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "ThinkSonic Global Solution Pvrt Ltd",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Advance Estimating",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "E and Y",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "ATEU Software",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Suraksha Constructions",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "S R Constructions",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Khyath Tech Media Pvt Ltd",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Innoknowvex Pvt Ltd",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Trelleborg India Pvt. Ltd",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Three Plus Architects And Engineers",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Ust Global",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "SASMOS HET Technologies",
+        "unique_placed_students": 4
+      },
+      {
+        "company": "Evobi Automations",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Elobchip Electronics",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "First Floor Digital agency",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "SAVHN Tech Solutions",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "esenz innovations pvt. ltd.",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Sniper Systems & Solutions Pvt Ltd.",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "7 Edge",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Akamai Technologies",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Desapex",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Cyber Intelligence Global LLP",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "DigiBull AI Private Limited",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Sonata Software",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Maharaja Institute of Technology Mysore",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Happiest Minds",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Berger Paints",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Builtech Engineering Solutions",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "IFFCO Dubai",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Godigit",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Globussoft",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "At & S",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Fourth Wall Studio",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Emplay",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Indo-Mim",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Jaro Education",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Smartsoc",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Shahi Exports",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Vidyanth Edutech Pvt Ltd",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "KGK Engineering",
+        "unique_placed_students": 3
+      },
+      {
+        "company": "Sacha Engineering",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Sanrad Medical Systems Pvt Ltd",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Immaculate Education Service",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "KodNest Technologies Pvt Ltd",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Lumen Tech",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Zero 2 Infinity",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Xtransmatrix",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Abhivriddhi Constructions",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Abhivriddhi Infratech",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Amarakosha Tech",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "EV91 Technologies Pvt. Ltd.",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Conceptia Software Tecchnologies Pvt Ltd",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "ATME College of Engineering",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Accenture",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "AUNDE Boshoku Pvt. Ltd.",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Hexaware",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "CGS",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Specbee",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Vidhyanth",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Vlookup Business Solutions Pvt. Ltd.",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Technodyne Informatics",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Prakruthi Constructions",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Rangsons Aerospace Private Limited",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Nascent Constructions",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "NNF Tech Pvt ltd",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Muthoot Finance Corp",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Object IT Solutions",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "QC Consulting Pvt Ltd.",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Quest Global",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "RP Automation",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Padmini Aromatics",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Hombale Constructions",
+        "unique_placed_students": 2
+      },
+      {
+        "company": "Armsoftech Air",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Altimetrik",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Dms, Rie",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Alchemy Techsol India Pvt. Ltd.",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Airowire Network Pvt Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Anasol Consultancy Services",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Aahana Systems and Solutions",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "IQVIA",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "ICRC",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Hutech Solutions",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Hyhaus",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "G7 CR Technologies India Pvt. Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "HermanMiller",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "First American",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "ExcelSoft Technologies Pvt Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "E Civil Consulting Engineers",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Crayon",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Cleanfix Schevaran Systems PVT LTD",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Christ College Srirampura, Mysuru",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Credenza Building Solutions",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Destination Codegnan",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Difacto Robotics Automation",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Askar Microns",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Capulus Technologies Private Limited",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Capgemini",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Bytamorph Zona Pvt Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "BRR Mahajana First Grade College, Mysuru",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Bajaj Allianz",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Armsoftech company",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Automotive Excel",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "BOSCH Limited Adugodi",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "JSS Science and Technology University",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Isecurion Technology and Consulting Pvt Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "IQVIA Rds India pvt Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Intern at sukta solutions pvt Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Icube Consulting Services",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Kyndryl",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "L&T",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Maple Labs",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Robosoft Technologies Private Limited",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Rk Infrastructures",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Rishifibc",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Resourcepro",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Relyonsoft Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Planiya Designs And Constructions",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Priacc Innovations",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Outworx",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Nexus Digitech Solutions",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Narayana Health Care",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Nakshatra Namaha Creations",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "NDRK first grade college",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "PEOL Technologies",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Omni Matrix Pvt ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Sanria Engineering and Consulting",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "STEM Avishkar",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Tayana Mobility Technologies Pvt. Ltd.",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "TCS - Prime",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "TCS",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Sree Cauvery First Grade College",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Spinny",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Software Engineer at Securaa.io",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Technical Trainee",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Team Lease",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Universal Surveyors And Soil Testing Lab",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Unicorn Medix",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Thought works",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "V2Soft Pvt. Ltd",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Welspun",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Virtuele",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Yeshas Academy",
+        "unique_placed_students": 1
+      },
+      {
+        "company": "Zscaler",
+        "unique_placed_students": 1
+      }
+    ]
+  },
+  "by_year": {
+    "2022-23": {
+      "companies_by_offers": [
+        {
+          "company": "IOPEX Technologies",
+          "total_offers": 55
+        },
+        {
+          "company": "6D Technologies",
+          "total_offers": 24
+        },
+        {
+          "company": "Teachnook",
+          "total_offers": 21
+        },
+        {
+          "company": "EduStation",
+          "total_offers": 20
+        },
+        {
+          "company": "TCS Ninja",
+          "total_offers": 18
+        },
+        {
+          "company": "Ethnus",
+          "total_offers": 18
+        },
+        {
+          "company": "First floor",
+          "total_offers": 17
+        },
+        {
+          "company": "Tecnotree",
+          "total_offers": 17
+        },
+        {
+          "company": "Launched Global",
+          "total_offers": 15
+        },
+        {
+          "company": "Tech Mahindra",
+          "total_offers": 14
+        },
+        {
+          "company": "Isocrates",
+          "total_offers": 10
+        },
+        {
+          "company": "Skillumni",
+          "total_offers": 10
+        },
+        {
+          "company": "Rinex Technologies",
+          "total_offers": 8
+        },
+        {
+          "company": "TalentPace",
+          "total_offers": 6
+        },
+        {
+          "company": "Strategent Tech",
+          "total_offers": 6
+        },
+        {
+          "company": "TCS Digital",
+          "total_offers": 6
+        },
+        {
+          "company": "Juego Studios",
+          "total_offers": 5
+        },
+        {
+          "company": "Accord Software",
+          "total_offers": 5
+        },
+        {
+          "company": "Coforge BPS",
+          "total_offers": 5
+        },
+        {
+          "company": "E and Y",
+          "total_offers": 4
+        },
+        {
+          "company": "Indo-Mim",
+          "total_offers": 3
+        },
+        {
+          "company": "IBM",
+          "total_offers": 3
+        },
+        {
+          "company": "Happiest Minds",
+          "total_offers": 3
+        },
+        {
+          "company": "First Floor Digital agency",
+          "total_offers": 3
+        },
+        {
+          "company": "Smartsoc",
+          "total_offers": 3
+        },
+        {
+          "company": "Shahi Exports",
+          "total_offers": 3
+        },
+        {
+          "company": "KGK Engineering",
+          "total_offers": 3
+        },
+        {
+          "company": "Emplay",
+          "total_offers": 3
+        },
+        {
+          "company": "Pentagon Space",
+          "total_offers": 3
+        },
+        {
+          "company": "Sonata Software",
+          "total_offers": 3
+        },
+        {
+          "company": "Specbee",
+          "total_offers": 2
+        },
+        {
+          "company": "Lumen Tech",
+          "total_offers": 2
+        },
+        {
+          "company": "Quest Global",
+          "total_offers": 2
+        },
+        {
+          "company": "Hexaware",
+          "total_offers": 2
+        },
+        {
+          "company": "Amarakosha Tech",
+          "total_offers": 2
+        },
+        {
+          "company": "Sacha Engineering",
+          "total_offers": 2
+        },
+        {
+          "company": "KodNest Technologies Pvt Ltd",
+          "total_offers": 2
+        },
+        {
+          "company": "Accenture",
+          "total_offers": 1
+        },
+        {
+          "company": "Armsoftech company",
+          "total_offers": 1
+        },
+        {
+          "company": "Automotive Excel",
+          "total_offers": 1
+        },
+        {
+          "company": "IQVIA Rds India pvt Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "IQVIA",
+          "total_offers": 1
+        },
+        {
+          "company": "Hyhaus",
+          "total_offers": 1
+        },
+        {
+          "company": "ExcelSoft Technologies Pvt Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "First American",
+          "total_offers": 1
+        },
+        {
+          "company": "Armsoftech Air",
+          "total_offers": 1
+        },
+        {
+          "company": "Intern at sukta solutions pvt Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "Maharaja Institute of Technology Mysore",
+          "total_offers": 1
+        },
+        {
+          "company": "Robosoft Technologies Private Limited",
+          "total_offers": 1
+        },
+        {
+          "company": "Maple Labs",
+          "total_offers": 1
+        },
+        {
+          "company": "NDRK first grade college",
+          "total_offers": 1
+        },
+        {
+          "company": "Software Engineer at Securaa.io",
+          "total_offers": 1
+        },
+        {
+          "company": "Technical Trainee",
+          "total_offers": 1
+        },
+        {
+          "company": "Thought works",
+          "total_offers": 1
+        },
+        {
+          "company": "Welspun",
+          "total_offers": 1
+        },
+        {
+          "company": "Zscaler",
+          "total_offers": 1
+        }
+      ],
+      "companies_by_unique_placed": [
+        {
+          "company": "IOPEX Technologies",
+          "unique_placed_students": 55
+        },
+        {
+          "company": "6D Technologies",
+          "unique_placed_students": 24
+        },
+        {
+          "company": "Teachnook",
+          "unique_placed_students": 21
+        },
+        {
+          "company": "EduStation",
+          "unique_placed_students": 20
+        },
+        {
+          "company": "TCS Ninja",
+          "unique_placed_students": 18
+        },
+        {
+          "company": "Ethnus",
+          "unique_placed_students": 18
+        },
+        {
+          "company": "First floor",
+          "unique_placed_students": 17
+        },
+        {
+          "company": "Tecnotree",
+          "unique_placed_students": 17
+        },
+        {
+          "company": "Launched Global",
+          "unique_placed_students": 15
+        },
+        {
+          "company": "Tech Mahindra",
+          "unique_placed_students": 14
+        },
+        {
+          "company": "Isocrates",
+          "unique_placed_students": 10
+        },
+        {
+          "company": "Skillumni",
+          "unique_placed_students": 10
+        },
+        {
+          "company": "Rinex Technologies",
+          "unique_placed_students": 8
+        },
+        {
+          "company": "TalentPace",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "Strategent Tech",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "TCS Digital",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "Juego Studios",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Accord Software",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Coforge BPS",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "E and Y",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Indo-Mim",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "IBM",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Happiest Minds",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "First Floor Digital agency",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Smartsoc",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Shahi Exports",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "KGK Engineering",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Emplay",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Pentagon Space",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Sonata Software",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Specbee",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Lumen Tech",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Quest Global",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Hexaware",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Amarakosha Tech",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Sacha Engineering",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "KodNest Technologies Pvt Ltd",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Accenture",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Armsoftech company",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Automotive Excel",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "IQVIA Rds India pvt Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "IQVIA",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Hyhaus",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "ExcelSoft Technologies Pvt Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "First American",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Armsoftech Air",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Intern at sukta solutions pvt Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Maharaja Institute of Technology Mysore",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Robosoft Technologies Private Limited",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Maple Labs",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "NDRK first grade college",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Software Engineer at Securaa.io",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Technical Trainee",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Thought works",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Welspun",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Zscaler",
+          "unique_placed_students": 1
+        }
+      ],
+      "departments_by_offers": [
+        {
+          "department": "CSE",
+          "total_offers": 85
+        },
+        {
+          "department": "MBA",
+          "total_offers": 71
+        },
+        {
+          "department": "ISE",
+          "total_offers": 66
+        },
+        {
+          "department": "ECE",
+          "total_offers": 59
+        },
+        {
+          "department": "MCA",
+          "total_offers": 27
+        },
+        {
+          "department": "Mechanical",
+          "total_offers": 25
+        },
+        {
+          "department": "CIVIL",
+          "total_offers": 14
+        }
+      ],
+      "departments_by_unique_placed": [
+        {
+          "department": "MBA",
+          "unique_placed_students": 71
+        },
+        {
+          "department": "CSE",
+          "unique_placed_students": 67
+        },
+        {
+          "department": "ISE",
+          "unique_placed_students": 57
+        },
+        {
+          "department": "ECE",
+          "unique_placed_students": 54
+        },
+        {
+          "department": "MCA",
+          "unique_placed_students": 26
+        },
+        {
+          "department": "Mechanical",
+          "unique_placed_students": 20
+        },
+        {
+          "department": "CIVIL",
+          "unique_placed_students": 14
+        }
+      ]
+    },
+    "2023-24": {
+      "companies_by_offers": [
+        {
+          "company": "Nexus India Pvt Ltd",
+          "total_offers": 36
+        },
+        {
+          "company": "Teachnook",
+          "total_offers": 18
+        },
+        {
+          "company": "EqualizeRCM",
+          "total_offers": 17
+        },
+        {
+          "company": "Launched",
+          "total_offers": 16
+        },
+        {
+          "company": "Itc Infotech",
+          "total_offers": 15
+        },
+        {
+          "company": "EduStation",
+          "total_offers": 14
+        },
+        {
+          "company": "IOPEX Technologies",
+          "total_offers": 13
+        },
+        {
+          "company": "Skillumni",
+          "total_offers": 8
+        },
+        {
+          "company": "TCS Ninja",
+          "total_offers": 8
+        },
+        {
+          "company": "IBM",
+          "total_offers": 7
+        },
+        {
+          "company": "Infosys",
+          "total_offers": 6
+        },
+        {
+          "company": "Coforge",
+          "total_offers": 5
+        },
+        {
+          "company": "TCS Digital",
+          "total_offers": 5
+        },
+        {
+          "company": "Aarbee Structures",
+          "total_offers": 4
+        },
+        {
+          "company": "Ust Global",
+          "total_offers": 4
+        },
+        {
+          "company": "Godigit",
+          "total_offers": 3
+        },
+        {
+          "company": "Berger Paints",
+          "total_offers": 3
+        },
+        {
+          "company": "Akamai Technologies",
+          "total_offers": 3
+        },
+        {
+          "company": "7 Edge",
+          "total_offers": 3
+        },
+        {
+          "company": "Maharaja Institute of Technology Mysore",
+          "total_offers": 2
+        },
+        {
+          "company": "ATME College of Engineering",
+          "total_offers": 2
+        },
+        {
+          "company": "Immaculate Education Service",
+          "total_offers": 2
+        },
+        {
+          "company": "Bajaj Allianz",
+          "total_offers": 1
+        },
+        {
+          "company": "Airowire Network Pvt Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "Accenture",
+          "total_offers": 1
+        },
+        {
+          "company": "BOSCH Limited Adugodi",
+          "total_offers": 1
+        },
+        {
+          "company": "Alchemy Techsol India Pvt. Ltd.",
+          "total_offers": 1
+        },
+        {
+          "company": "Aahana Systems and Solutions",
+          "total_offers": 1
+        },
+        {
+          "company": "Icube Consulting Services",
+          "total_offers": 1
+        },
+        {
+          "company": "ICRC",
+          "total_offers": 1
+        },
+        {
+          "company": "G7 CR Technologies India Pvt. Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "Hutech Solutions",
+          "total_offers": 1
+        },
+        {
+          "company": "Crayon",
+          "total_offers": 1
+        },
+        {
+          "company": "Destination Codegnan",
+          "total_offers": 1
+        },
+        {
+          "company": "Difacto Robotics Automation",
+          "total_offers": 1
+        },
+        {
+          "company": "Dms, Rie",
+          "total_offers": 1
+        },
+        {
+          "company": "Capgemini",
+          "total_offers": 1
+        },
+        {
+          "company": "Capulus Technologies Private Limited",
+          "total_offers": 1
+        },
+        {
+          "company": "Advanced Transmission",
+          "total_offers": 1
+        },
+        {
+          "company": "Nakshatra Namaha Creations",
+          "total_offers": 1
+        },
+        {
+          "company": "L&T",
+          "total_offers": 1
+        },
+        {
+          "company": "Kyndryl",
+          "total_offers": 1
+        },
+        {
+          "company": "Isecurion Technology and Consulting Pvt Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "JSS Science and Technology University",
+          "total_offers": 1
+        },
+        {
+          "company": "Priacc Innovations",
+          "total_offers": 1
+        },
+        {
+          "company": "Outworx",
+          "total_offers": 1
+        },
+        {
+          "company": "Nexus Digitech Solutions",
+          "total_offers": 1
+        },
+        {
+          "company": "Narayana Health Care",
+          "total_offers": 1
+        },
+        {
+          "company": "Launched Global",
+          "total_offers": 1
+        },
+        {
+          "company": "Sanria Engineering and Consulting",
+          "total_offers": 1
+        },
+        {
+          "company": "Relyonsoft Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "Resourcepro",
+          "total_offers": 1
+        },
+        {
+          "company": "TCS - Prime",
+          "total_offers": 1
+        },
+        {
+          "company": "Sree Cauvery First Grade College",
+          "total_offers": 1
+        },
+        {
+          "company": "Rishifibc",
+          "total_offers": 1
+        },
+        {
+          "company": "Team Lease",
+          "total_offers": 1
+        },
+        {
+          "company": "Tech Mahindra",
+          "total_offers": 1
+        },
+        {
+          "company": "Theorem",
+          "total_offers": 1
+        },
+        {
+          "company": "Virtuele",
+          "total_offers": 1
+        },
+        {
+          "company": "Yeshas Academy",
+          "total_offers": 1
+        }
+      ],
+      "companies_by_unique_placed": [
+        {
+          "company": "Nexus India Pvt Ltd",
+          "unique_placed_students": 36
+        },
+        {
+          "company": "Teachnook",
+          "unique_placed_students": 18
+        },
+        {
+          "company": "EqualizeRCM",
+          "unique_placed_students": 17
+        },
+        {
+          "company": "Launched",
+          "unique_placed_students": 16
+        },
+        {
+          "company": "Itc Infotech",
+          "unique_placed_students": 15
+        },
+        {
+          "company": "EduStation",
+          "unique_placed_students": 14
+        },
+        {
+          "company": "IOPEX Technologies",
+          "unique_placed_students": 13
+        },
+        {
+          "company": "Skillumni",
+          "unique_placed_students": 8
+        },
+        {
+          "company": "TCS Ninja",
+          "unique_placed_students": 8
+        },
+        {
+          "company": "IBM",
+          "unique_placed_students": 7
+        },
+        {
+          "company": "Infosys",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "Coforge",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "TCS Digital",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Aarbee Structures",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Ust Global",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Godigit",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Berger Paints",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Akamai Technologies",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "7 Edge",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Maharaja Institute of Technology Mysore",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "ATME College of Engineering",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Immaculate Education Service",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Bajaj Allianz",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Airowire Network Pvt Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Accenture",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "BOSCH Limited Adugodi",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Alchemy Techsol India Pvt. Ltd.",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Aahana Systems and Solutions",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Icube Consulting Services",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "ICRC",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "G7 CR Technologies India Pvt. Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Hutech Solutions",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Crayon",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Destination Codegnan",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Difacto Robotics Automation",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Dms, Rie",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Capgemini",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Capulus Technologies Private Limited",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Advanced Transmission",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Nakshatra Namaha Creations",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "L&T",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Kyndryl",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Isecurion Technology and Consulting Pvt Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "JSS Science and Technology University",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Priacc Innovations",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Outworx",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Nexus Digitech Solutions",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Narayana Health Care",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Launched Global",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Sanria Engineering and Consulting",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Relyonsoft Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Resourcepro",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "TCS - Prime",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Sree Cauvery First Grade College",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Rishifibc",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Team Lease",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Tech Mahindra",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Theorem",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Virtuele",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Yeshas Academy",
+          "unique_placed_students": 1
+        }
+      ],
+      "departments_by_offers": [
+        {
+          "department": "MBA",
+          "total_offers": 73
+        },
+        {
+          "department": "MCA",
+          "total_offers": 36
+        },
+        {
+          "department": "CSE",
+          "total_offers": 34
+        },
+        {
+          "department": "ISE",
+          "total_offers": 29
+        },
+        {
+          "department": "Mechanical",
+          "total_offers": 24
+        },
+        {
+          "department": "CIVIL",
+          "total_offers": 21
+        },
+        {
+          "department": "ECE",
+          "total_offers": 15
+        }
+      ],
+      "departments_by_unique_placed": [
+        {
+          "department": "MBA",
+          "unique_placed_students": 72
+        },
+        {
+          "department": "MCA",
+          "unique_placed_students": 34
+        },
+        {
+          "department": "CSE",
+          "unique_placed_students": 27
+        },
+        {
+          "department": "ISE",
+          "unique_placed_students": 26
+        },
+        {
+          "department": "Mechanical",
+          "unique_placed_students": 23
+        },
+        {
+          "department": "CIVIL",
+          "unique_placed_students": 21
+        },
+        {
+          "department": "ECE",
+          "unique_placed_students": 14
+        }
+      ]
+    },
+    "2024-25": {
+      "companies_by_offers": [
+        {
+          "company": "Emmvee Energy",
+          "total_offers": 60
+        },
+        {
+          "company": "Teachnook",
+          "total_offers": 56
+        },
+        {
+          "company": "Launched Global",
+          "total_offers": 51
+        },
+        {
+          "company": "Intrainz Innovation",
+          "total_offers": 27
+        },
+        {
+          "company": "Tata Electronics",
+          "total_offers": 24
+        },
+        {
+          "company": "Technook",
+          "total_offers": 16
+        },
+        {
+          "company": "WizzyBox",
+          "total_offers": 14
+        },
+        {
+          "company": "Leepra Technologies Pvt Ltd",
+          "total_offers": 11
+        },
+        {
+          "company": "Skyra",
+          "total_offers": 10
+        },
+        {
+          "company": "Skyra Techscape Pvt., Ltd.",
+          "total_offers": 10
+        },
+        {
+          "company": "Advanced Transmission",
+          "total_offers": 10
+        },
+        {
+          "company": "Infosys",
+          "total_offers": 9
+        },
+        {
+          "company": "EduStation",
+          "total_offers": 9
+        },
+        {
+          "company": "IBM",
+          "total_offers": 5
+        },
+        {
+          "company": "Aarbee Structures",
+          "total_offers": 5
+        },
+        {
+          "company": "Coforge BPS",
+          "total_offers": 5
+        },
+        {
+          "company": "Dyashin Technosoft",
+          "total_offers": 5
+        },
+        {
+          "company": "Skillumini",
+          "total_offers": 5
+        },
+        {
+          "company": "ThinkSonic Global Solution Pvrt Ltd",
+          "total_offers": 4
+        },
+        {
+          "company": "Khyath Tech Media Pvt Ltd",
+          "total_offers": 4
+        },
+        {
+          "company": "Skillumni",
+          "total_offers": 4
+        },
+        {
+          "company": "Tech Mahindra",
+          "total_offers": 4
+        },
+        {
+          "company": "Evobi Automations",
+          "total_offers": 3
+        },
+        {
+          "company": "Vidyanth Edutech Pvt Ltd",
+          "total_offers": 3
+        },
+        {
+          "company": "Cyber Intelligence Global LLP",
+          "total_offers": 3
+        },
+        {
+          "company": "Vidhyanth",
+          "total_offers": 2
+        },
+        {
+          "company": "Muthoot Finance Corp",
+          "total_offers": 2
+        },
+        {
+          "company": "Technodyne Informatics",
+          "total_offers": 2
+        },
+        {
+          "company": "CGS",
+          "total_offers": 2
+        },
+        {
+          "company": "Sanrad Medical Systems Pvt Ltd",
+          "total_offers": 2
+        },
+        {
+          "company": "Conceptia Software Tecchnologies Pvt Ltd",
+          "total_offers": 2
+        },
+        {
+          "company": "Object IT Solutions",
+          "total_offers": 2
+        },
+        {
+          "company": "Cleanfix Schevaran Systems PVT LTD",
+          "total_offers": 1
+        },
+        {
+          "company": "Christ College Srirampura, Mysuru",
+          "total_offers": 1
+        },
+        {
+          "company": "BRR Mahajana First Grade College, Mysuru",
+          "total_offers": 1
+        },
+        {
+          "company": "Bytamorph Zona Pvt Ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "HermanMiller",
+          "total_offers": 1
+        },
+        {
+          "company": "TCS",
+          "total_offers": 1
+        },
+        {
+          "company": "Spinny",
+          "total_offers": 1
+        },
+        {
+          "company": "V2Soft Pvt. Ltd",
+          "total_offers": 1
+        }
+      ],
+      "companies_by_unique_placed": [
+        {
+          "company": "Emmvee Energy",
+          "unique_placed_students": 60
+        },
+        {
+          "company": "Teachnook",
+          "unique_placed_students": 56
+        },
+        {
+          "company": "Launched Global",
+          "unique_placed_students": 51
+        },
+        {
+          "company": "Intrainz Innovation",
+          "unique_placed_students": 27
+        },
+        {
+          "company": "Tata Electronics",
+          "unique_placed_students": 24
+        },
+        {
+          "company": "Technook",
+          "unique_placed_students": 16
+        },
+        {
+          "company": "WizzyBox",
+          "unique_placed_students": 14
+        },
+        {
+          "company": "Leepra Technologies Pvt Ltd",
+          "unique_placed_students": 11
+        },
+        {
+          "company": "Skyra",
+          "unique_placed_students": 10
+        },
+        {
+          "company": "Skyra Techscape Pvt., Ltd.",
+          "unique_placed_students": 10
+        },
+        {
+          "company": "Advanced Transmission",
+          "unique_placed_students": 10
+        },
+        {
+          "company": "Infosys",
+          "unique_placed_students": 9
+        },
+        {
+          "company": "EduStation",
+          "unique_placed_students": 9
+        },
+        {
+          "company": "IBM",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Aarbee Structures",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Coforge BPS",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Dyashin Technosoft",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Skillumini",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "ThinkSonic Global Solution Pvrt Ltd",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Khyath Tech Media Pvt Ltd",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Skillumni",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Tech Mahindra",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Evobi Automations",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Vidyanth Edutech Pvt Ltd",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Cyber Intelligence Global LLP",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Vidhyanth",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Muthoot Finance Corp",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Technodyne Informatics",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "CGS",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Sanrad Medical Systems Pvt Ltd",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Conceptia Software Tecchnologies Pvt Ltd",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Object IT Solutions",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Cleanfix Schevaran Systems PVT LTD",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Christ College Srirampura, Mysuru",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "BRR Mahajana First Grade College, Mysuru",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Bytamorph Zona Pvt Ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "HermanMiller",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "TCS",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Spinny",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "V2Soft Pvt. Ltd",
+          "unique_placed_students": 1
+        }
+      ],
+      "departments_by_offers": [
+        {
+          "department": "MBA",
+          "total_offers": 108
+        },
+        {
+          "department": "ECE",
+          "total_offers": 85
+        },
+        {
+          "department": "CSE",
+          "total_offers": 59
+        },
+        {
+          "department": "MCA",
+          "total_offers": 56
+        },
+        {
+          "department": "Mechanical",
+          "total_offers": 33
+        },
+        {
+          "department": "ISE",
+          "total_offers": 30
+        },
+        {
+          "department": "CIVIL",
+          "total_offers": 8
+        }
+      ],
+      "departments_by_unique_placed": [
+        {
+          "department": "MBA",
+          "unique_placed_students": 107
+        },
+        {
+          "department": "ECE",
+          "unique_placed_students": 73
+        },
+        {
+          "department": "CSE",
+          "unique_placed_students": 49
+        },
+        {
+          "department": "Mechanical",
+          "unique_placed_students": 33
+        },
+        {
+          "department": "MCA",
+          "unique_placed_students": 33
+        },
+        {
+          "department": "ISE",
+          "unique_placed_students": 27
+        },
+        {
+          "department": "CIVIL",
+          "unique_placed_students": 8
+        }
+      ]
+    },
+    "2025-26": {
+      "companies_by_offers": [
+        {
+          "company": "Emmvee Energy",
+          "total_offers": 59
+        },
+        {
+          "company": "Intraniz / Internspot",
+          "total_offers": 50
+        },
+        {
+          "company": "Pentagon Space",
+          "total_offers": 44
+        },
+        {
+          "company": "rProcess",
+          "total_offers": 24
+        },
+        {
+          "company": "Awign",
+          "total_offers": 23
+        },
+        {
+          "company": "WizzyBox",
+          "total_offers": 21
+        },
+        {
+          "company": "Dhee Coding",
+          "total_offers": 20
+        },
+        {
+          "company": "Sr'S Adyapan Edutech Private Limited",
+          "total_offers": 19
+        },
+        {
+          "company": "QSpiders",
+          "total_offers": 17
+        },
+        {
+          "company": "K12 Technologies",
+          "total_offers": 15
+        },
+        {
+          "company": "Foxconn",
+          "total_offers": 15
+        },
+        {
+          "company": "MGH Infrastructure",
+          "total_offers": 14
+        },
+        {
+          "company": "Global Quest Technologies",
+          "total_offers": 12
+        },
+        {
+          "company": "Codeyoung",
+          "total_offers": 12
+        },
+        {
+          "company": "SMG Ventures",
+          "total_offers": 11
+        },
+        {
+          "company": "Kaynes Technology",
+          "total_offers": 11
+        },
+        {
+          "company": "Prabodhitha",
+          "total_offers": 10
+        },
+        {
+          "company": "NBS Bio Scientific Pvt. Ltd",
+          "total_offers": 9
+        },
+        {
+          "company": "Pricol Precision Products Pvt. Ltd",
+          "total_offers": 9
+        },
+        {
+          "company": "Machani Ramesh Engineering Pvt. Ltd.",
+          "total_offers": 8
+        },
+        {
+          "company": "Tycoon Innovative Technology",
+          "total_offers": 7
+        },
+        {
+          "company": "Yoho Interiors",
+          "total_offers": 7
+        },
+        {
+          "company": "Nexus India INC",
+          "total_offers": 6
+        },
+        {
+          "company": "Kuduma Precisions",
+          "total_offers": 6
+        },
+        {
+          "company": "Sobha Limited",
+          "total_offers": 6
+        },
+        {
+          "company": "Theorem",
+          "total_offers": 6
+        },
+        {
+          "company": "Shathayu Constructions",
+          "total_offers": 6
+        },
+        {
+          "company": "BK Power Tech",
+          "total_offers": 5
+        },
+        {
+          "company": "Alpha Innovations",
+          "total_offers": 5
+        },
+        {
+          "company": "Mphasis",
+          "total_offers": 5
+        },
+        {
+          "company": "Zenith Constructions",
+          "total_offers": 5
+        },
+        {
+          "company": "IBM",
+          "total_offers": 5
+        },
+        {
+          "company": "HeartiestMind Technologies",
+          "total_offers": 5
+        },
+        {
+          "company": "Trelleborg India Pvt. Ltd",
+          "total_offers": 4
+        },
+        {
+          "company": "Infosys",
+          "total_offers": 4
+        },
+        {
+          "company": "Advance Estimating",
+          "total_offers": 4
+        },
+        {
+          "company": "ATEU Software",
+          "total_offers": 4
+        },
+        {
+          "company": "Vstand4U",
+          "total_offers": 4
+        },
+        {
+          "company": "S R Constructions",
+          "total_offers": 4
+        },
+        {
+          "company": "SASMOS HET Technologies",
+          "total_offers": 4
+        },
+        {
+          "company": "Suraksha Constructions",
+          "total_offers": 4
+        },
+        {
+          "company": "Innoknowvex Pvt Ltd",
+          "total_offers": 4
+        },
+        {
+          "company": "Three Plus Architects And Engineers",
+          "total_offers": 4
+        },
+        {
+          "company": "TCS Digital",
+          "total_offers": 3
+        },
+        {
+          "company": "esenz innovations pvt. ltd.",
+          "total_offers": 3
+        },
+        {
+          "company": "IFFCO Dubai",
+          "total_offers": 3
+        },
+        {
+          "company": "At & S",
+          "total_offers": 3
+        },
+        {
+          "company": "Desapex",
+          "total_offers": 3
+        },
+        {
+          "company": "Dyashin Technosoft",
+          "total_offers": 3
+        },
+        {
+          "company": "DigiBull AI Private Limited",
+          "total_offers": 3
+        },
+        {
+          "company": "Builtech Engineering Solutions",
+          "total_offers": 3
+        },
+        {
+          "company": "Sniper Systems & Solutions Pvt Ltd.",
+          "total_offers": 3
+        },
+        {
+          "company": "SAVHN Tech Solutions",
+          "total_offers": 3
+        },
+        {
+          "company": "Jaro Education",
+          "total_offers": 3
+        },
+        {
+          "company": "Globussoft",
+          "total_offers": 3
+        },
+        {
+          "company": "Elobchip Electronics",
+          "total_offers": 3
+        },
+        {
+          "company": "Fourth Wall Studio",
+          "total_offers": 3
+        },
+        {
+          "company": "Zero 2 Infinity",
+          "total_offers": 2
+        },
+        {
+          "company": "EV91 Technologies Pvt. Ltd.",
+          "total_offers": 2
+        },
+        {
+          "company": "Abhivriddhi Constructions",
+          "total_offers": 2
+        },
+        {
+          "company": "Abhivriddhi Infratech",
+          "total_offers": 2
+        },
+        {
+          "company": "AUNDE Boshoku Pvt. Ltd.",
+          "total_offers": 2
+        },
+        {
+          "company": "Vlookup Business Solutions Pvt. Ltd.",
+          "total_offers": 2
+        },
+        {
+          "company": "Xtransmatrix",
+          "total_offers": 2
+        },
+        {
+          "company": "Prakruthi Constructions",
+          "total_offers": 2
+        },
+        {
+          "company": "Padmini Aromatics",
+          "total_offers": 2
+        },
+        {
+          "company": "Nascent Constructions",
+          "total_offers": 2
+        },
+        {
+          "company": "NNF Tech Pvt ltd",
+          "total_offers": 2
+        },
+        {
+          "company": "Hombale Constructions",
+          "total_offers": 2
+        },
+        {
+          "company": "QC Consulting Pvt Ltd.",
+          "total_offers": 2
+        },
+        {
+          "company": "Rangsons Aerospace Private Limited",
+          "total_offers": 2
+        },
+        {
+          "company": "RP Automation",
+          "total_offers": 2
+        },
+        {
+          "company": "E Civil Consulting Engineers",
+          "total_offers": 1
+        },
+        {
+          "company": "Askar Microns",
+          "total_offers": 1
+        },
+        {
+          "company": "Credenza Building Solutions",
+          "total_offers": 1
+        },
+        {
+          "company": "Altimetrik",
+          "total_offers": 1
+        },
+        {
+          "company": "Anasol Consultancy Services",
+          "total_offers": 1
+        },
+        {
+          "company": "Planiya Designs And Constructions",
+          "total_offers": 1
+        },
+        {
+          "company": "Omni Matrix Pvt ltd",
+          "total_offers": 1
+        },
+        {
+          "company": "PEOL Technologies",
+          "total_offers": 1
+        },
+        {
+          "company": "Rk Infrastructures",
+          "total_offers": 1
+        },
+        {
+          "company": "STEM Avishkar",
+          "total_offers": 1
+        },
+        {
+          "company": "Universal Surveyors And Soil Testing Lab",
+          "total_offers": 1
+        },
+        {
+          "company": "Tayana Mobility Technologies Pvt. Ltd.",
+          "total_offers": 1
+        },
+        {
+          "company": "Unicorn Medix",
+          "total_offers": 1
+        }
+      ],
+      "companies_by_unique_placed": [
+        {
+          "company": "Emmvee Energy",
+          "unique_placed_students": 59
+        },
+        {
+          "company": "Intraniz / Internspot",
+          "unique_placed_students": 50
+        },
+        {
+          "company": "Pentagon Space",
+          "unique_placed_students": 44
+        },
+        {
+          "company": "rProcess",
+          "unique_placed_students": 24
+        },
+        {
+          "company": "Awign",
+          "unique_placed_students": 23
+        },
+        {
+          "company": "WizzyBox",
+          "unique_placed_students": 21
+        },
+        {
+          "company": "Dhee Coding",
+          "unique_placed_students": 20
+        },
+        {
+          "company": "Sr'S Adyapan Edutech Private Limited",
+          "unique_placed_students": 19
+        },
+        {
+          "company": "QSpiders",
+          "unique_placed_students": 17
+        },
+        {
+          "company": "K12 Technologies",
+          "unique_placed_students": 15
+        },
+        {
+          "company": "Foxconn",
+          "unique_placed_students": 15
+        },
+        {
+          "company": "MGH Infrastructure",
+          "unique_placed_students": 14
+        },
+        {
+          "company": "Global Quest Technologies",
+          "unique_placed_students": 12
+        },
+        {
+          "company": "Codeyoung",
+          "unique_placed_students": 12
+        },
+        {
+          "company": "SMG Ventures",
+          "unique_placed_students": 11
+        },
+        {
+          "company": "Kaynes Technology",
+          "unique_placed_students": 11
+        },
+        {
+          "company": "Prabodhitha",
+          "unique_placed_students": 10
+        },
+        {
+          "company": "NBS Bio Scientific Pvt. Ltd",
+          "unique_placed_students": 9
+        },
+        {
+          "company": "Pricol Precision Products Pvt. Ltd",
+          "unique_placed_students": 9
+        },
+        {
+          "company": "Machani Ramesh Engineering Pvt. Ltd.",
+          "unique_placed_students": 8
+        },
+        {
+          "company": "Tycoon Innovative Technology",
+          "unique_placed_students": 7
+        },
+        {
+          "company": "Yoho Interiors",
+          "unique_placed_students": 7
+        },
+        {
+          "company": "Nexus India INC",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "Kuduma Precisions",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "Sobha Limited",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "Theorem",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "Shathayu Constructions",
+          "unique_placed_students": 6
+        },
+        {
+          "company": "BK Power Tech",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Alpha Innovations",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Mphasis",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Zenith Constructions",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "IBM",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "HeartiestMind Technologies",
+          "unique_placed_students": 5
+        },
+        {
+          "company": "Trelleborg India Pvt. Ltd",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Infosys",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Advance Estimating",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "ATEU Software",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Vstand4U",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "S R Constructions",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "SASMOS HET Technologies",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Suraksha Constructions",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Innoknowvex Pvt Ltd",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "Three Plus Architects And Engineers",
+          "unique_placed_students": 4
+        },
+        {
+          "company": "TCS Digital",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "esenz innovations pvt. ltd.",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "IFFCO Dubai",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "At & S",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Desapex",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Dyashin Technosoft",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "DigiBull AI Private Limited",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Builtech Engineering Solutions",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Sniper Systems & Solutions Pvt Ltd.",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "SAVHN Tech Solutions",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Jaro Education",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Globussoft",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Elobchip Electronics",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Fourth Wall Studio",
+          "unique_placed_students": 3
+        },
+        {
+          "company": "Zero 2 Infinity",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "EV91 Technologies Pvt. Ltd.",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Abhivriddhi Constructions",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Abhivriddhi Infratech",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "AUNDE Boshoku Pvt. Ltd.",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Vlookup Business Solutions Pvt. Ltd.",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Xtransmatrix",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Prakruthi Constructions",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Padmini Aromatics",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Nascent Constructions",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "NNF Tech Pvt ltd",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Hombale Constructions",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "QC Consulting Pvt Ltd.",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "Rangsons Aerospace Private Limited",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "RP Automation",
+          "unique_placed_students": 2
+        },
+        {
+          "company": "E Civil Consulting Engineers",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Askar Microns",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Credenza Building Solutions",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Altimetrik",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Anasol Consultancy Services",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Planiya Designs And Constructions",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Omni Matrix Pvt ltd",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "PEOL Technologies",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Rk Infrastructures",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "STEM Avishkar",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Universal Surveyors And Soil Testing Lab",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Tayana Mobility Technologies Pvt. Ltd.",
+          "unique_placed_students": 1
+        },
+        {
+          "company": "Unicorn Medix",
+          "unique_placed_students": 1
+        }
+      ],
+      "departments_by_offers": [
+        {
+          "department": "ECE",
+          "total_offers": 115
+        },
+        {
+          "department": "CSE",
+          "total_offers": 93
+        },
+        {
+          "department": "CIVIL",
+          "total_offers": 92
+        },
+        {
+          "department": "MBA",
+          "total_offers": 61
+        },
+        {
+          "department": "Mechanical",
+          "total_offers": 56
+        },
+        {
+          "department": "AI",
+          "total_offers": 46
+        },
+        {
+          "department": "ISE",
+          "total_offers": 40
+        },
+        {
+          "department": "MCA",
+          "total_offers": 33
+        },
+        {
+          "department": "DS",
+          "total_offers": 28
+        },
+        {
+          "department": "CSBS",
+          "total_offers": 24
+        },
+        {
+          "department": "BCA",
+          "total_offers": 14
+        }
+      ],
+      "departments_by_unique_placed": [
+        {
+          "department": "ECE",
+          "unique_placed_students": 98
+        },
+        {
+          "department": "CIVIL",
+          "unique_placed_students": 86
+        },
+        {
+          "department": "CSE",
+          "unique_placed_students": 73
+        },
+        {
+          "department": "MBA",
+          "unique_placed_students": 59
+        },
+        {
+          "department": "AI",
+          "unique_placed_students": 40
+        },
+        {
+          "department": "Mechanical",
+          "unique_placed_students": 39
+        },
+        {
+          "department": "MCA",
+          "unique_placed_students": 33
+        },
+        {
+          "department": "ISE",
+          "unique_placed_students": 32
+        },
+        {
+          "department": "DS",
+          "unique_placed_students": 24
+        },
+        {
+          "department": "CSBS",
+          "unique_placed_students": 21
+        },
+        {
+          "department": "BCA",
+          "unique_placed_students": 14
+        }
+      ]
+    }
+  }
+}

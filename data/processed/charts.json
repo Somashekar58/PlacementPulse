@@ -1,0 +1,278 @@
+{
+  "years": [
+    "2022-23",
+    "2023-24",
+    "2024-25",
+    "2025-26"
+  ],
+  "year_totals": [
+    {
+      "academic_year": "2022-23",
+      "total_offers": 347,
+      "unique_placed_students": 309,
+      "distinct_companies": 56
+    },
+    {
+      "academic_year": "2023-24",
+      "total_offers": 232,
+      "unique_placed_students": 217,
+      "distinct_companies": 60
+    },
+    {
+      "academic_year": "2024-25",
+      "total_offers": 379,
+      "unique_placed_students": 330,
+      "distinct_companies": 40
+    },
+    {
+      "academic_year": "2025-26",
+      "total_offers": 602,
+      "unique_placed_students": 519,
+      "distinct_companies": 85
+    }
+  ],
+  "department_trends": {
+    "AI": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 46,
+        "unique_placed_students": 40
+      }
+    ],
+    "BCA": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 14,
+        "unique_placed_students": 14
+      }
+    ],
+    "CIVIL": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 14,
+        "unique_placed_students": 14
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 21,
+        "unique_placed_students": 21
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 8,
+        "unique_placed_students": 8
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 92,
+        "unique_placed_students": 86
+      }
+    ],
+    "CSBS": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 24,
+        "unique_placed_students": 21
+      }
+    ],
+    "CSE": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 85,
+        "unique_placed_students": 67
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 34,
+        "unique_placed_students": 27
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 59,
+        "unique_placed_students": 49
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 93,
+        "unique_placed_students": 73
+      }
+    ],
+    "DS": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 0,
+        "unique_placed_students": 0
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 28,
+        "unique_placed_students": 24
+      }
+    ],
+    "ECE": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 59,
+        "unique_placed_students": 54
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 15,
+        "unique_placed_students": 14
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 85,
+        "unique_placed_students": 73
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 115,
+        "unique_placed_students": 98
+      }
+    ],
+    "ISE": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 66,
+        "unique_placed_students": 57
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 29,
+        "unique_placed_students": 26
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 30,
+        "unique_placed_students": 27
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 40,
+        "unique_placed_students": 32
+      }
+    ],
+    "MBA": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 71,
+        "unique_placed_students": 71
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 73,
+        "unique_placed_students": 72
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 108,
+        "unique_placed_students": 107
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 61,
+        "unique_placed_students": 59
+      }
+    ],
+    "MCA": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 27,
+        "unique_placed_students": 26
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 36,
+        "unique_placed_students": 34
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 56,
+        "unique_placed_students": 33
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 33,
+        "unique_placed_students": 33
+      }
+    ],
+    "Mechanical": [
+      {
+        "academic_year": "2022-23",
+        "total_offers": 25,
+        "unique_placed_students": 20
+      },
+      {
+        "academic_year": "2023-24",
+        "total_offers": 24,
+        "unique_placed_students": 23
+      },
+      {
+        "academic_year": "2024-25",
+        "total_offers": 33,
+        "unique_placed_students": 33
+      },
+      {
+        "academic_year": "2025-26",
+        "total_offers": 56,
+        "unique_placed_students": 39
+      }
+    ]
+  }
+}
