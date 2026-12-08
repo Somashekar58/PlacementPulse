@@ -9,6 +9,7 @@ import pytest
 
 from src.app.config import settings
 from src.app.generator import PlacementGenerator, SYSTEM_PROMPT, build_user_prompt
+from src.app.guardrails import verify_output
 from src.app.retriever import NOT_AVAILABLE_MSG, PlacementRetriever
 
 
@@ -50,6 +51,18 @@ class _FakeGroqClient:
     def __init__(self, fail_primary: bool = False, fail_all: bool = False) -> None:
         self.chat = SimpleNamespace(
             completions=_FakeCompletions(fail_primary=fail_primary, fail_all=fail_all)
+        )
+
+
+class _UnavailableGroqClient:
+    def __init__(self) -> None:
+        self.chat = SimpleNamespace(completions=self)
+
+    def create(self, **kwargs):
+        return SimpleNamespace(
+            choices=[
+                SimpleNamespace(message=SimpleNamespace(content=NOT_AVAILABLE_MSG))
+            ]
         )
 
 
@@ -98,6 +111,22 @@ def test_missing_data_short_circuits_without_calling_groq(
     assert result.answer == NOT_AVAILABLE_MSG
     assert result.model_used == "none"
     assert len(fake_client.chat.completions.calls) == 0
+
+
+def test_model_false_unavailable_uses_matching_retrieved_facts(
+    retriever: PlacementRetriever,
+) -> None:
+    retrieval = retriever.retrieve(
+        "How did ECE placements change over four years?", top_k=5
+    )
+    result = PlacementGenerator(client=_UnavailableGroqClient()).generate(retrieval)
+
+    assert retrieval.matched is True
+    assert result.matched is True
+    assert "Four-year placement trend for ECE" in result.answer
+    assert "2022-23" in result.answer
+    assert "2025-26" in result.answer
+    assert verify_output(result.answer, retrieval).passed is True
 
 
 def test_rate_limit_falls_back_to_second_free_model(

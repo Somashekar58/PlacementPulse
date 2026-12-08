@@ -239,7 +239,7 @@ Short, accurate, year-explicit answers written only from retrieved facts.
 - Every number in an answer appears in a retrieved fact.
 - Every answer names its academic year(s).
 - Offers and unique placed students are not confused in any test answer.
-- Missing data returns exactly `"Not available in the placement data"`.
+- If the model returns the no-data fallback despite intent-matching retrieved facts, return those facts verbatim; otherwise missing data returns exactly `"Not available in the placement data"`.
 - Groq errors and rate limits produce a friendly message, not a crash.
 - Typical response time is under 3 seconds.
 

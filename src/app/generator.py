@@ -48,6 +48,25 @@ def build_user_prompt(query: str, hits: list[RetrievedFact]) -> str:
     )
 
 
+def _matching_retrieved_facts(
+    retrieval: RetrievalResult,
+) -> tuple[str, list[RetrievedFact]] | None:
+    """Return facts matching the parsed intent for a grounded no-answer fallback."""
+    fact_types = set(retrieval.parsed.fact_types)
+    if not fact_types:
+        return None
+
+    hits = [
+        hit
+        for hit in retrieval.hits
+        if hit.metadata.get("fact_type") in fact_types
+    ]
+    if not hits:
+        return None
+
+    return "\n".join(hit.document for hit in hits), hits
+
+
 class PlacementGenerator:
     """Generates grounded placement answers via Groq free-tier models (0 MB local RAM)."""
 
@@ -124,6 +143,18 @@ class PlacementGenerator:
                 answer = self._call_model(client, model_name, user_prompt)
                 if not answer:
                     answer = NOT_AVAILABLE_MSG
+                if answer == NOT_AVAILABLE_MSG:
+                    fallback = _matching_retrieved_facts(retrieval)
+                    if fallback is not None:
+                        fallback_answer, fallback_hits = fallback
+                        return GenerationResult(
+                            query=retrieval.query,
+                            answer=fallback_answer,
+                            facts_used=fallback_hits,
+                            matched=True,
+                            model_used="retrieved_facts",
+                            latency_ms=round((time.perf_counter() - t0) * 1000, 2),
+                        )
                 return GenerationResult(
                     query=retrieval.query,
                     answer=answer,
