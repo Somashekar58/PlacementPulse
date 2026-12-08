@@ -92,6 +92,18 @@ class RetrievalResult:
     latency_ms: float
 
 
+def matching_retrieved_facts(retrieval: RetrievalResult) -> list[RetrievedFact]:
+    """Return retrieved facts whose types match the parsed query intent."""
+    fact_types = set(retrieval.parsed.fact_types)
+    if not fact_types:
+        return []
+    return [
+        hit
+        for hit in retrieval.hits
+        if hit.metadata.get("fact_type") in fact_types
+    ]
+
+
 def _extract_years(q_lower: str) -> tuple[list[str], str | None]:
     """Extract canonical academic years or flag out-of-range years."""
     found: list[str] = []

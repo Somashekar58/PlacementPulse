@@ -29,6 +29,22 @@ class _FakeGroqClient:
         )
 
 
+class _YearlessGroqClient:
+    def __init__(self) -> None:
+        self.chat = SimpleNamespace(completions=self)
+
+    def create(self, **kwargs):
+        return SimpleNamespace(
+            choices=[
+                SimpleNamespace(
+                    message=SimpleNamespace(
+                        content="Teachnook hired 31 CSE students and made 31 offers."
+                    )
+                )
+            ]
+        )
+
+
 @pytest.fixture(scope="module")
 def client() -> TestClient:
     with TestClient(app) as test_client:
@@ -105,6 +121,26 @@ def test_chat_end_to_end_and_api_alias(client: TestClient) -> None:
     assert pii.status_code == 200
     assert pii.json()["status"] == "blocked"
     assert pii.json()["guardrail_reason"] == "pii_request"
+
+
+def test_yearless_model_answer_falls_back_to_matching_facts(
+    client: TestClient,
+) -> None:
+    _, generator = _get_chat_runtime()
+    generator._client = _YearlessGroqClient()
+
+    response = client.post(
+        "/chat",
+        json={"query": "Which company hired the most CSE students in 2024-25?"},
+    )
+
+    assert response.status_code == 200
+    result = response.json()
+    assert result["status"] == "ok"
+    assert result["guardrail_reason"] == "retrieved_facts_fallback"
+    assert result["model_used"] == "retrieved_facts"
+    assert "2024-25" in result["answer"]
+    assert "Teachnook" in result["answer"]
 
 
 def test_generation_failure_is_not_reported_as_success(

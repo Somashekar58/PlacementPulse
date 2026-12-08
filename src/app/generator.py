@@ -9,7 +9,12 @@ from typing import Any
 from groq import Groq
 
 from src.app.config import settings
-from src.app.retriever import NOT_AVAILABLE_MSG, RetrievalResult, RetrievedFact
+from src.app.retriever import (
+    NOT_AVAILABLE_MSG,
+    RetrievalResult,
+    RetrievedFact,
+    matching_retrieved_facts,
+)
 
 SYSTEM_PROMPT = """You are PlacementPulse, the official MIT Mysore Placement Assistant.
 Follow these strict rules for EVERY response:
@@ -46,25 +51,6 @@ def build_user_prompt(query: str, hits: list[RetrievedFact]) -> str:
         f"Retrieved Facts:\n{facts_block}\n\n"
         "Answer the question concisely using ONLY the Retrieved Facts above."
     )
-
-
-def _matching_retrieved_facts(
-    retrieval: RetrievalResult,
-) -> tuple[str, list[RetrievedFact]] | None:
-    """Return facts matching the parsed intent for a grounded no-answer fallback."""
-    fact_types = set(retrieval.parsed.fact_types)
-    if not fact_types:
-        return None
-
-    hits = [
-        hit
-        for hit in retrieval.hits
-        if hit.metadata.get("fact_type") in fact_types
-    ]
-    if not hits:
-        return None
-
-    return "\n".join(hit.document for hit in hits), hits
 
 
 class PlacementGenerator:
@@ -144,12 +130,11 @@ class PlacementGenerator:
                 if not answer:
                     answer = NOT_AVAILABLE_MSG
                 if answer == NOT_AVAILABLE_MSG:
-                    fallback = _matching_retrieved_facts(retrieval)
-                    if fallback is not None:
-                        fallback_answer, fallback_hits = fallback
+                    fallback_hits = matching_retrieved_facts(retrieval)
+                    if fallback_hits:
                         return GenerationResult(
                             query=retrieval.query,
-                            answer=fallback_answer,
+                            answer="\n".join(hit.document for hit in fallback_hits),
                             facts_used=fallback_hits,
                             matched=True,
                             model_used="retrieved_facts",

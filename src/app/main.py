@@ -186,7 +186,7 @@ def _get_chat_runtime() -> tuple[Any, Any]:
 
 def _handle_chat(query: str) -> ChatResponse:
     from src.app.guardrails import check_input, verify_output
-    from src.app.retriever import NOT_AVAILABLE_MSG
+    from src.app.retriever import NOT_AVAILABLE_MSG, matching_retrieved_facts
 
     t0 = time.perf_counter()
 
@@ -225,6 +225,15 @@ def _handle_chat(query: str) -> ChatResponse:
 
     # Phase 6: Post-LLM output guardrail
     out = verify_output(gen.answer, retrieval)
+    used_retrieved_facts = False
+    if not out.passed:
+        fallback_hits = matching_retrieved_facts(retrieval)
+        if fallback_hits:
+            fallback_answer = "\n".join(hit.document for hit in fallback_hits)
+            fallback_out = verify_output(fallback_answer, retrieval)
+            if fallback_out.passed:
+                out = fallback_out
+                used_retrieved_facts = True
 
     if not retrieval.matched or not out.passed or out.answer == NOT_AVAILABLE_MSG:
         return ChatResponse(
@@ -242,8 +251,8 @@ def _handle_chat(query: str) -> ChatResponse:
         status="ok",
         answer=out.answer,
         facts_used=facts,
-        guardrail_reason="ok",
-        model_used=gen.model_used,
+        guardrail_reason="retrieved_facts_fallback" if used_retrieved_facts else "ok",
+        model_used="retrieved_facts" if used_retrieved_facts else gen.model_used,
         latency_ms=round((time.perf_counter() - t0) * 1000, 2),
     )
 
